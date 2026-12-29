@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03101a">
+<title>اختبار البنية التحتية لتكنولوجيا المعلومات IT Infrastructure</title>
+<meta name="description" content="٢٥٠ سؤال اختيار من متعدد وصح وخطأ في مادة البنية التحتية لتكنولوجيا المعلومات، مع النتيجة والمراجعة وإعادة الاختبار.">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="اختبار البنية التحتية لتكنولوجيا المعلومات IT Infrastructure">
+<meta property="og:description" content="٢٥٠ سؤال اختيار من متعدد وصح وخطأ في مادة البنية التحتية لتكنولوجيا المعلومات، مع النتيجة والمراجعة وإعادة الاختبار.">
+<meta property="og:url" content="https://alikhlf772-dev.github.io/it-infrastructure-bubble-sheet-4th-year-ali-khalaf/">
+<meta property="og:image" content="https://alikhlf772-dev.github.io/it-infrastructure-bubble-sheet-4th-year-ali-khalaf/og-image.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="اختبار البنية التحتية لتكنولوجيا المعلومات IT Infrastructure">
+<meta name="twitter:description" content="٢٥٠ سؤال اختيار من متعدد وصح وخطأ في مادة البنية التحتية لتكنولوجيا المعلومات، مع النتيجة والمراجعة وإعادة الاختبار.">
+<meta name="twitter:image" content="https://alikhlf772-dev.github.io/it-infrastructure-bubble-sheet-4th-year-ali-khalaf/og-image.jpg?v=1">
+<style>
+  :root{
+    --bg0:#03101a; --bg1:#061c28; --bg2:#082532;
+    --card:rgba(10,30,42,.95); --card2:rgba(7,22,32,.97);
+    --line:rgba(64,220,235,.16); --line2:rgba(64,220,235,.30);
+    --ink:#eaf7fb; --muted:#8fb4c6;
+    --cyan:#26e3d6; --cyan2:#0ea5c9; --cyan3:#7ff3ff;
+    --good:#25c977; --goodbg:rgba(37,201,119,.12); --goodline:rgba(37,201,119,.55);
+    --bad:#ef5350; --badbg:rgba(239,83,80,.10); --badline:rgba(239,83,80,.55);
+    --radius:22px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh; color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(38,227,214,.16), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(14,165,201,.14), transparent 60%),
+      radial-gradient(700px 500px at 50% 110%, rgba(38,227,214,.10), transparent 60%),
+      linear-gradient(180deg, var(--bg0), var(--bg1) 45%, var(--bg2));
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* ---- علامة مائية ---- */
+  .wm{position:fixed;inset:0;z-index:0;pointer-events:none;user-select:none;opacity:.075;
+      background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22340%22%20height%3D%22170%22%3E%3Ctext%20x%3D%22170%22%20y%3D%2285%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2246%22%20fill%3D%22%23bff4ff%22%20text-anchor%3D%22middle%22%20transform%3D%22rotate%28-25%20170%2085%29%22%3EAlikhlf%3C%2Ftext%3E%3C%2Fsvg%3E");
+      background-repeat:repeat;background-size:340px 170px}
+  .wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:14px 14px 34px}
+
+  /* ---- الهيدر ---- */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 10px}
+  .hdrs{width:38px;display:flex;align-items:center}
+  .brand{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;font-size:15.5px;font-weight:800;text-align:center}
+  .brand .dot{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(145deg,var(--cyan),var(--cyan2));color:#04202a;font-size:17px;
+    box-shadow:0 0 0 1px rgba(255,255,255,.12), 0 6px 18px -8px rgba(38,227,214,.9)}
+  .count{font-size:12.5px;font-weight:700;color:var(--cyan3);border:1px solid var(--line2);
+    background:rgba(38,227,214,.08);border-radius:999px;padding:6px 12px;white-space:nowrap}
+  .hdr{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .iconbtn{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);
+    color:var(--cyan3);display:grid;place-items:center;font-size:16px;cursor:pointer}
+  .iconbtn:active{transform:translateY(1px)}
+
+  /* ---- شريط التقدم ---- */
+  .barwrap{padding:2px 0 10px}
+  .barwrap.nobar{visibility:hidden;height:0;padding:0;overflow:hidden}
+  .barline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}
+  .pctxt{font-size:12.5px;font-weight:800;color:var(--cyan3)}
+  .bar{position:relative;height:9px;border-radius:999px;background:rgba(255,255,255,.08);overflow:visible}
+  .bar.seek{cursor:ew-resize;touch-action:none}
+  .bar i{position:absolute;top:0;bottom:0;right:0;width:0;border-radius:999px;
+    background:linear-gradient(90deg,var(--cyan2),var(--cyan3));box-shadow:0 0 14px rgba(38,227,214,.55)}
+  .bar-dot{position:absolute;top:50%;left:0;margin-left:-1px;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;
+    background:#fff;box-shadow:0 0 10px rgba(38,227,214,.9)}
+
+  /* ---- كروت ---- */
+  .card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);
+    border-radius:var(--radius);padding:18px 16px;box-shadow:0 18px 40px -28px #000, inset 0 1px 0 rgba(255,255,255,.03)}
+  .card + .card{margin-top:14px}
+
+  /* ---- البداية ---- */
+  .intro{text-align:center;padding:0;overflow:hidden}
+  .hero{position:relative;margin:-1px -1px 0;padding:16px 12px 4px;
+    background:radial-gradient(120% 90% at 50% 0%, rgba(38,227,214,.18), transparent 62%)}
+  .hero svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;filter:drop-shadow(0 12px 30px rgba(38,227,214,.35))}
+  .h-title{font-size:clamp(23px,6.6vw,30px);font-weight:900;margin:6px 0 2px;letter-spacing:-.2px}
+  .en{font-size:14px;letter-spacing:2px;color:var(--cyan);font-weight:700;margin:0 0 14px;direction:ltr}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px}
+  .stat{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);padding:9px 6px}
+  .stat .lbl{font-size:11px;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:4px;margin-bottom:5px}
+  .stat .val{font-size:13.5px;font-weight:800;color:#fff}
+  .intro .pad{padding:0 16px 30px}
+  .btn{width:100%;min-height:54px;border:0;border-radius:16px;font:inherit;font-size:17px;font-weight:900;
+    color:#03242c;cursor:pointer;background:linear-gradient(135deg,var(--cyan3),var(--cyan) 45%,var(--cyan2));
+    box-shadow:0 14px 30px -14px rgba(38,227,214,.85), inset 0 1px 0 rgba(255,255,255,.5);
+    display:inline-flex;align-items:center;justify-content:center;gap:9px}
+  .btn:active{transform:translateY(1px)}
+  .btn:focus{outline:none}
+  .btn:focus-visible{outline:2px solid var(--cyan3);outline-offset:2px}
+  .btn:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}
+  .bye{margin:16px 0 2px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:10px;justify-content:center}
+  .bye:before,.bye:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+  .bye-name{font-family:Georgia,serif;font-size:22px;color:var(--cyan3);margin:6px 0 0;letter-spacing:3px}
+  .intro .sign{margin:14px 0 0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;
+    font-size:24px;letter-spacing:2.5px;direction:ltr;line-height:1.2;
+    background:linear-gradient(135deg,var(--cyan3),var(--cyan) 55%,var(--cyan2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 12px rgba(38,227,214,.28))}
+  .intro .sign-sub{margin:7px 0 0;font-weight:800;font-size:16.5px;letter-spacing:.2px;line-height:1.5;
+    background:linear-gradient(135deg,var(--cyan3),var(--cyan) 55%,var(--cyan2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 8px rgba(38,227,214,.22))}
+  .intro .resume-note{margin:2px 0 12px;font-size:13.5px;font-weight:800;color:var(--muted)}
+  .intro .btn + .btn{margin-top:10px}
+
+  /* ---- السؤال ---- */
+  .qpill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--cyan3);
+    border:1px solid var(--line2);background:rgba(38,227,214,.08);border-radius:999px;padding:6px 12px;margin:0 0 10px}
+  .q-text{font-size:18.5px;font-weight:800;line-height:1.75;margin:0 0 14px;display:block}
+  .q-text .num{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:10px;font-size:13px;vertical-align:middle;margin-inline-end:8px;
+    background:linear-gradient(145deg,rgba(38,227,214,.22),rgba(14,165,201,.16));color:var(--cyan3);border:1px solid var(--line2)}
+  .imp-badge{display:inline-block;vertical-align:middle;margin-inline-start:8px;font-size:11px;font-weight:900;line-height:1;padding:5px 9px;border-radius:999px;
+    background:linear-gradient(135deg,var(--cyan3),var(--cyan2));color:#04242c;white-space:nowrap}
+  .opts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  .opt{width:100%;display:flex;align-items:center;gap:11px;font:inherit;text-align:right;cursor:pointer;
+    background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:13px 12px;
+    color:var(--ink);min-height:54px;transition:border-color .15s, background .15s, transform .1s}
+  .opt:active{transform:translateY(1px)}
+  .opt .key{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;
+    color:var(--cyan3);border:1px solid var(--line2);background:rgba(38,227,214,.07)}
+  .opt .txt{flex:1;min-width:0;font-size:15.5px;line-height:1.6;font-weight:600}
+  .opt .mark{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(255,255,255,.18);
+    display:grid;place-items:center;font-size:13px;color:transparent}
+  .opt.locked{cursor:default}
+  .opt.correct{background:var(--goodbg);border-color:var(--goodline)}
+  .opt.correct .key{border-color:var(--goodline);background:rgba(37,201,119,.18);color:#9df0c4}
+  .opt.correct .mark{border-color:var(--good);background:var(--good);color:#04231a}
+  .opt.wrong{background:var(--badbg);border-color:var(--badline)}
+  .opt.wrong .key{border-color:var(--badline);background:rgba(239,83,80,.16);color:#ffc0be}
+  .opt.wrong .mark{border-color:var(--bad);background:var(--bad);color:#2a0808}
+  .opt.dim{opacity:.62}
+  .fb{margin-top:12px;border-radius:14px;padding:0;overflow:hidden}
+  .fb:empty{display:none}
+  .fbx{border-radius:14px;padding:11px 13px;border:1px solid;font-size:14px;line-height:1.7}
+  .fbx.bad{background:var(--badbg);border-color:var(--badline);color:#ffd4d2}
+  .fbx.good{background:var(--goodbg);border-color:var(--goodline);color:#c9f7dc}
+  .fbx .row{display:flex;align-items:flex-start;gap:7px}
+  .fbx .row + .row{margin-top:5px}
+  .fbx b{flex:none}
+  .actions{display:flex;gap:9px;margin-top:14px}
+  .actions .btn{min-height:50px;font-size:15.5px}
+
+  /* ---- النتيجة ---- */
+  .result{text-align:center}
+  .rh{display:flex;align-items:center;justify-content:center;gap:8px;font-size:19px;font-weight:900;margin:0 0 14px}
+  .ring{--p:0;position:relative;width:196px;height:196px;border-radius:50%;margin:4px auto 14px;
+    background:conic-gradient(from -90deg, var(--cyan3) 0, var(--cyan) calc(var(--p) * 1%), rgba(255,255,255,.07) 0);
+    box-shadow:0 0 34px -8px rgba(38,227,214,.55)}
+  .ringin{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:156px;height:156px;border-radius:50%;
+    background:radial-gradient(circle at 50% 30%, #0b2734, #061722 70%);display:grid;place-items:center;border:1px solid rgba(38,227,214,.18)}
+  .pctv{font-size:36px;font-weight:900;color:#fff;letter-spacing:-1px}
+  .scoreline{font-size:15px;color:var(--muted);margin:0 0 4px}
+  .statrow{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0 12px}
+  .rstat{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);padding:11px 10px;
+    display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .rstat .n{font-size:19px;font-weight:900}
+  .rstat .t{font-size:12px;color:var(--muted)}
+  .rstat.ok{border-color:var(--goodline);background:var(--goodbg)}
+  .rstat.ok .n{color:#9df0c4}
+  .rstat.no{border-color:var(--badline);background:var(--badbg)}
+  .rstat.no .n{color:#ffc0be}
+  .eval{border:1px solid var(--line2);border-radius:14px;background:rgba(38,227,214,.07);padding:11px 12px;
+    font-size:14.5px;font-weight:800;color:var(--cyan3);margin:0 0 4px}
+  .eval .sub{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-top:4px}
+
+  /* ---- المراجعة ---- */
+  .review{margin-top:14px;padding:16px 14px}
+  .rv-h{display:flex;align-items:center;gap:8px;font-size:17.5px;font-weight:900;margin:0 0 12px}
+  .rv-sum{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+  .rv-pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;border-radius:999px;
+    padding:5px 11px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+  .rv-pill.ok{background:var(--goodbg);color:#9df0c4;border-color:var(--goodline)}
+  .rv-pill.no{background:var(--badbg);color:#ffc0be;border-color:var(--badline)}
+  .rv-t{font-size:14.5px;font-weight:800;margin:14px 0 8px;display:flex;align-items:center;gap:7px}
+  .rv-t .n{font-size:12.5px;color:var(--muted);font-weight:700}
+  .rv-t.no{color:#ff9d9a}
+  .rv-t.ok{color:#8ce7b6}
+  .rv-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .rv-item{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);overflow:hidden}
+  .rv-item.no{border-color:var(--badline);background:rgba(239,83,80,.06)}
+  .rv-item.ok{border-color:var(--goodline);background:rgba(37,201,119,.05)}
+  .rv-head{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;color:inherit;
+    font:inherit;text-align:right;padding:11px 12px;cursor:pointer}
+  .rv-ico{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900}
+  .rv-item.ok .rv-ico{background:var(--good);color:#04231a}
+  .rv-item.no .rv-ico{background:var(--bad);color:#2a0808}
+  .rv-head .rv-q{flex:1;min-width:0;font-size:14.5px;font-weight:700;line-height:1.6}
+  .rv-head .chev{flex:none;color:var(--muted);font-size:12px;transition:transform .15s}
+  .rv-item.open .chev{transform:rotate(180deg)}
+  .rv-body{padding:0 12px 12px;display:none}
+  .rv-item.open .rv-body{display:block}
+  .rv-line{font-size:13.5px;line-height:1.7;display:flex;gap:7px;align-items:flex-start;margin-top:6px}
+  .rv-line b{flex:none}
+  .rv-line.good{color:#9df0c4}
+  .rv-line.bad{color:#ffc0be}
+  .rv-empty{font-size:14px;color:var(--muted);margin:0}
+  .rv-toggle{width:100%;text-align:center;font:inherit;font-weight:800;font-size:14.5px;background:rgba(255,255,255,.04);
+    color:var(--cyan3);border:1px solid var(--line2);border-radius:12px;padding:11px;cursor:pointer;margin-top:10px;min-height:46px}
+
+  @media (max-width:430px){
+    .wm{background-size:300px 150px}
+    .intro .sign-sub{font-size:15px}
+    .intro .sign{font-size:21px}
+    .wrap{padding:10px 10px 26px}
+    .card{padding:15px 12px;border-radius:18px}
+    .q-text{font-size:16.5px}
+    .opt .txt{font-size:14.5px}
+    .opt{padding:11px 10px;min-height:50px}
+    .stat .val{font-size:12px}
+    .stat .lbl{font-size:10px}
+    .ring{width:168px;height:168px}
+    .ringin{width:134px;height:134px}
+    .pctv{font-size:31px}
+    .brand{font-size:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wm" aria-hidden="true"></div>
+<div class="wrap">
+  <div id="top"></div>
+  <div class="barwrap" id="barWrap">
+    <div class="barline"><span class="pctxt" id="pctxt">٠٪</span></div>
+    <div class="bar" id="barTrack"><i id="bar"><b class="bar-dot" aria-hidden="true"></b></i></div>
+  </div>
+  <main id="screen"></main>
+</div>
+<script>
+(function(){
+  "use strict";
+
+  var PER = 2;
+  var ar = "٠١٢٣٤٥٦٧٨٩";
+  function d(n){ return String(n).replace(/[0-9]/g, function(c){ return ar[+c]; }); }
+  function pct(n){ return d(n) + "٪"; }
+  function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+  var SHOW_GEAR = false; // زرار الإعدادات مخفي من الواجهة كلها (الكود بتاعه موجود زي ما هو)
+  var TFV = ["✓", "✘"];
+  var KEYS = ["أ","ب","ج","د"];
+
+  var topEl    = document.getElementById("top");
+  var screenEl = document.getElementById("screen");
+  var barEl    = document.getElementById("bar");
+  var barTrack = document.getElementById("barTrack");
+  var pctEl    = document.getElementById("pctxt");
+  var idx = 0, score = 0, answered = false, answers = [];
+
+  // ---- حفظ الموقع والتنقل من الشريط ----
+  var PROG_KEY = "alikhlf_infra_quiz_progress";
+  var seekEnabled = false, seeking = false, skipSave = false;
+  function saveProgress(){
+    if (skipSave) return;
+    try{ localStorage.setItem(PROG_KEY, JSON.stringify({ v:1, idx:idx, score:score, answers:answers })); }catch(e){}
+  }
+  function clearProgress(){ try{ localStorage.removeItem(PROG_KEY); }catch(e){} }
+  function readSaved(){
+    try{
+      var raw = localStorage.getItem(PROG_KEY);
+      if (!raw) return null;
+      var o = JSON.parse(raw);
+      if (!o || o.v !== 1) return null;
+      if (typeof o.idx !== "number" || o.idx < 0 || o.idx >= QS.length) return null;
+      var rawA = o.answers || {}, hasAns = false;
+      for (var kk in rawA){ if (rawA.hasOwnProperty(kk)){ hasAns = true; break; } }
+      if (o.idx === 0 && !hasAns) return null;
+      return { idx: o.idx, score: (typeof o.score === "number" && o.score >= 0 ? o.score : 0), answersRaw: rawA };
+    }catch(e){ return null; }
+  }
+  function restoreProgress(){
+    var s = readSaved();
+    if (!s) return false;
+    var a = s.answersRaw, arr = [];
+    for (var k in a){
+      if (!a.hasOwnProperty(k)) continue;
+      var i = +k, rec = a[k];
+      if (i >= 0 && i < QS.length && rec && typeof rec.pick === "number") arr[i] = { pick: rec.pick, ok: !!rec.ok };
+    }
+    idx = s.idx;
+    score = s.score;
+    answers = arr;
+    return true;
+  }
+  function seekEnabledSet(on){
+    seekEnabled = on;
+    if (on) barTrack.classList.add("seek"); else barTrack.classList.remove("seek");
+  }
+  function barSeek(clientX){
+    if (!seekEnabled) return;
+    var r = barTrack.getBoundingClientRect();
+    if (!r.width) return;
+    var f = (r.right - clientX) / r.width;
+    if (f < 0) f = 0;
+    if (f > 1) f = 1;
+    var target = Math.floor(f * QS.length);
+    if (target > QS.length - 1) target = QS.length - 1;
+    if (target === idx) return;
+    idx = target;
+    skipSave = true;
+    renderQuestion();
+    skipSave = false;
+  }
+  barTrack.addEventListener("pointerdown", function(e){
+    if (!seekEnabled) return;
+    seeking = true;
+    if (barTrack.setPointerCapture){ try{ barTrack.setPointerCapture(e.pointerId); }catch(err){} }
+    barSeek(e.clientX);
+    e.preventDefault();
+  });
+  barTrack.addEventListener("pointermove", function(e){
+    if (!seeking) return;
+    barSeek(e.clientX);
+    e.preventDefault();
+  });
+  function endSeek(){
+    if (!seeking) return;
+    seeking = false;
+    saveProgress();
+  }
+  window.addEventListener("pointerup", endSeek);
+  window.addEventListener("pointercancel", endSeek);
+
+  function el(tag, cls, text){
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function setBar(f, showPct){
+    var p = Math.max(0, Math.min(100, Math.round(f * 100)));
+    barEl.style.width = p + "%";
+    if (showPct !== false) pctEl.textContent = pct(p);
+  }
+
+  // ---- الهيدر ----
+  function header(opts){
+    opts = opts || {};
+    topEl.innerHTML = "";
+    var row = el("div","top");
+
+    var side1 = el("div","hdrs");
+    if (opts.back){
+      var b = el("button","iconbtn","❮");
+      b.type = "button";
+      b.setAttribute("aria-label","السؤال السابق");
+      b.addEventListener("click", goPrev);
+      side1.appendChild(b);
+    } else if (opts.home){
+      var h = el("button","iconbtn","⌂");
+      h.type = "button";
+      h.setAttribute("aria-label","الرئيسية");
+      h.addEventListener("click", function(){ renderIntro(); window.scrollTo({top:0,behavior:"smooth"}); });
+      side1.appendChild(h);
+    }
+
+    var brand = el("div","brand");
+    brand.appendChild(el("span","dot","🎓"));
+    brand.appendChild(el("b",null,"اختبار البنية التحتية"));
+
+    var side2 = el("div","hdrs");
+    if (SHOW_GEAR && !opts.hideGear){
+      var g = el("button","iconbtn","⚙");
+      g.type = "button";
+      g.setAttribute("aria-label","إعادة الاختبار");
+      g.addEventListener("click", function(){
+        if (confirm("تبدأ الاختبار من الأول؟ كل الإجابات الحالية هتتمسح.")){
+          clearProgress(); idx = 0; score = 0; answers = [];
+          renderIntro(); window.scrollTo({top:0,behavior:"smooth"});
+        }
+      });
+      side2.appendChild(g);
+    }
+
+    row.appendChild(side1); row.appendChild(brand); row.appendChild(side2);
+    topEl.appendChild(row);
+  }
+
+  function heroSVG(){
+    return '<svg viewBox="0 0 420 230" role="img" aria-label="البنية التحتية لتكنولوجيا المعلومات">'
+    + '<defs>'
+    + '<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff3ff"/><stop offset="1" stop-color="#0ea5c9"/></linearGradient>'
+    + '<radialGradient id="gl" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#26e3d6" stop-opacity=".38"/><stop offset="1" stop-color="#26e3d6" stop-opacity="0"/></radialGradient>'
+    + '</defs>'
+    + '<ellipse cx="210" cy="112" rx="190" ry="104" fill="url(#gl)"/>'
+    + '<g fill="none" stroke="url(#lg)" stroke-width="1.2" opacity=".5">'
+    + '<path d="M8 66h44v-30h34"/><path d="M412 84h-40v-26h-30"/><path d="M14 176h48v-34h30"/><path d="M406 182h-46v-30h-26"/>'
+    + '</g>'
+    + '<g fill="none" stroke="url(#lg)" stroke-width="2" opacity=".9">'
+    + '<rect x="118" y="54" width="184" height="112" rx="12" fill="#08222e"/>'
+    + '<rect x="130" y="66" width="160" height="88" rx="7" fill="#04202a"/>'
+    + '<path d="M96 166h228l14 18H82z" fill="#0b2f3d"/>'
+    + '</g>'
+    + '<g fill="url(#lg)" opacity=".85">'
+    + '<rect x="142" y="80" width="52" height="7" rx="3.5"/><rect x="142" y="96" width="86" height="7" rx="3.5"/>'
+    + '<rect x="142" y="112" width="66" height="7" rx="3.5"/><rect x="142" y="128" width="40" height="7" rx="3.5"/>'
+    + '<rect x="236" y="80" width="42" height="55" rx="6" opacity=".55"/>'
+    + '</g>'
+    + '<g opacity=".9">'
+    + '<rect x="52" y="86" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="72" y="113" text-anchor="middle" font-size="18" fill="#7ff3ff">▤</text>'
+    + '<rect x="330" y="60" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="350" y="87" text-anchor="middle" font-size="18" fill="#7ff3ff">⚙</text>'
+    + '<rect x="330" y="132" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="350" y="159" text-anchor="middle" font-size="18" fill="#7ff3ff">▦</text>'
+    + '<rect x="52" y="140" width="40" height="40" rx="10" fill="#08222e" stroke="url(#lg)" stroke-width="1.6"/>'
+    + '<text x="72" y="167" text-anchor="middle" font-size="18" fill="#7ff3ff">◈</text>'
+    + '</g>'
+    + '</svg>';
+  }
+
+  function renderIntro(saved){
+    seekEnabledSet(false);
+    setBar(0, false);
+    pctEl.textContent = "٠٪";
+    document.getElementById("barWrap").classList.add("nobar");
+    header({hideGear:true});
+    screenEl.innerHTML = "";
+
+    var card = el("section","card intro");
+    var hero = el("div","hero");
+    hero.innerHTML = heroSVG();
+    card.appendChild(hero);
+
+    var pad = el("div","pad");
+    pad.appendChild(el("h1","h-title","اختبار البنية التحتية"));
+    var en = el("p","en","IT Infrastructure");
+    en.setAttribute("dir","ltr");
+    pad.appendChild(en);
+
+
+    if (saved){
+      pad.appendChild(el("p","resume-note","عندك تقدم محفوظ في الاختبار"));
+      var bResume = el("button","btn","كمّل من سؤال " + d(saved.idx + 1));
+      bResume.type = "button";
+      bResume.addEventListener("click", function(){
+        restoreProgress();
+        renderQuestion();
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+      pad.appendChild(bResume);
+      var bFresh = el("button","btn ghost","ابدأ من الأول");
+      bFresh.type = "button";
+      bFresh.addEventListener("click", function(){
+        clearProgress();
+        idx = 0; score = 0; answers = [];
+        renderQuestion();
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+      pad.appendChild(bFresh);
+    } else {
+      var b = el("button","btn","ابدأ الاختبار ▶");
+      b.type = "button";
+      b.addEventListener("click", function(){
+        idx = 0; score = 0; answers = [];
+        renderQuestion();
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+      pad.appendChild(b);
+    }
+    pad.appendChild(el("p","bye","بالتوفيق والنجاح"));
+    pad.appendChild(el("p","sign","Ali Khalaf"));
+    pad.appendChild(el("p","sign-sub","جروب بابل شيت ومراجعه امتحانات رابعه نظم 🎓"));
+    card.appendChild(pad);
+    screenEl.appendChild(card);
+  }
+
+  function renderQuestion(){
+    answered = false;
+    var item = QS[idx];
+    header({ back: idx > 0 });
+    document.getElementById("barWrap").classList.remove("nobar");
+    setBar(idx / QS.length);
+    screenEl.innerHTML = "";
+    screenEl.appendChild(el("div","qpill","السؤال " + d(idx+1) + " من " + d(QS.length)));
+
+    var card = el("section","card");
+
+    var h = el("h1","q-text");
+    h.appendChild(el("span","num", d(idx+1)));
+    h.appendChild(document.createTextNode(item.q));
+    if (item.imp) h.appendChild(el("span","imp-badge","مهم"));
+    card.appendChild(h);
+
+    var list = el("ul","opts");
+    item.o.forEach(function(txt, i){
+      var li = el("li");
+      var btn = el("button","opt");
+      btn.type = "button";
+      btn.appendChild(el("span","key", KEYS[i]));
+      btn.appendChild(el("span","txt", txt));
+      btn.appendChild(el("span","mark",""));
+      btn.addEventListener("click", function(){ choose(i); });
+      li.appendChild(btn);
+      list.appendChild(li);
+    });
+    card.appendChild(list);
+
+    var fb = el("div","fb");
+    fb.id = "fb";
+    fb.setAttribute("aria-live","polite");
+    card.appendChild(fb);
+
+    var actions = el("div","actions");
+    var prev = el("button","btn ghost","❮ السابق");
+    prev.type = "button";
+    prev.disabled = idx === 0;
+    prev.addEventListener("click", goPrev);
+    actions.appendChild(prev);
+
+    var next = el("button","btn", idx === QS.length - 1 ? "اعرض النتيجة" : "التالي ❯");
+    next.type = "button";
+    next.id = "next";
+    next.disabled = true;
+    next.addEventListener("click", goNext);
+    actions.appendChild(next);
+    card.appendChild(actions);
+
+    screenEl.appendChild(card);
+    seekEnabledSet(true);
+    var rec = answers[idx];
+    if (rec){ answered = true; applyAnswer(rec.pick, false); }
+    saveProgress();
+  }
+
+  function goPrev(){
+    if (idx === 0) return;
+    idx--;
+    renderQuestion();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+
+  function applyAnswer(i, focusNext){
+    var item = QS[idx];
+    var opts = screenEl.querySelectorAll(".opt");
+    var fb = document.getElementById("fb");
+
+    for (var k = 0; k < opts.length; k++){
+      opts[k].classList.add("locked");
+      opts[k].disabled = true;
+      if (k !== i && k !== item.a) opts[k].classList.add("dim");
+    }
+    opts[item.a].classList.add("correct");
+    opts[item.a].querySelector(".mark").textContent = "✓";
+
+    if (i === item.a){
+      fb.innerHTML = '<div class="fbx good"><div class="row"><b>✓</b><span>إجابة صحيحة</span></div></div>';
+    } else {
+      opts[i].classList.add("wrong");
+      opts[i].querySelector(".mark").textContent = "✗";
+      fb.innerHTML = '<div class="fbx bad">'
+        + '<div class="row"><b>✗</b><span>إجابة غير صحيحة</span></div>'
+        + '<div class="row"><b>✓</b><span>الإجابة الصحيحة: ' + KEYS[item.a] + ') ' + esc(item.o[item.a]) + '</span></div>'
+        + '</div>';
+    }
+
+    var nx = document.getElementById("next");
+    if (nx) nx.disabled = false;
+  }
+
+  function choose(i){
+    if (answered) return;
+    answered = true;
+    var item = QS[idx];
+    answers[idx] = { pick: i, ok: (i === item.a) };
+    if (i === item.a) score += PER;
+    applyAnswer(i, true);
+    saveProgress();
+  }
+
+  function goNext(){
+    if (idx === QS.length - 1){ renderResult(); return; }
+    idx++;
+    if (TF_START > 0 && idx === TF_START){ renderTransition(); return; }
+    renderQuestion();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+
+  var MCQ = [
+    { q:"أي استثمار يعالج بطء تبادل الملفات بين أقسام المؤسسة؟", o:["ترقية أجهزة الإسقاط", "استبدال الطابعات", "زيادة دقة الشاشات", "رفع كفاءة الشبكة الداخلية"], a:3 },
+    { q:"ارتفع عدد مستخدمي منصة الجامعة إلى الضعف، ما الخاصية المطلوبة لاستيعابهم؟", o:["سهولة الاستخدام", "قابلية النقل", "سرية البيانات", "قابلية التوسع"], a:3 },
+    { q:"أي مكون يعد من البرمجيات؟", o:["القرص الصلب", "الخادم", "المبدل", "نظام التشغيل"], a:3 },
+    { q:"ما المورد الذي يربط أجهزة معمل واحد داخل الشبكة المحلية؟", o:["المعالج", "المبدل", "قارئ البطاقات", "الماسح الضوئي"], a:1 },
+    { q:"أي مؤشر يقيس توافر خدمة التسجيل؟", o:["نسبة الوقت الذي يستطيع فيه الطالب استخدامها", "عدد الحقول في الاستمارة", "عدد أجهزة الموظفين", "حجم قاعدة بيانات الطالب"], a:0 },
+    { q:"كيف تدعم البنية التحتية قرار إعادة طلب صنف؟", o:["تغيير تصميم الفاتورة", "إتاحة أرصدة المخزون المحدثة لمدير المشتريات", "تكبير شاشة المدير", "زيادة عدد الطابعات"], a:1 },
+    { q:"ما المثال الأوضح لمشاركة الموارد؟", o:["حفظ الملفات على أقراص منفصلة", "استخدام عدة أقسام طابعة شبكية واحدة", "تخصيص طابعة مستقلة لكل موظف", "طباعة نسخ متعددة من تقرير"], a:1 },
+    { q:"أي تقنية ميزت الجيل الثاني من الحاسبات؟", o:["المعالجات الدقيقة", "الدوائر المتكاملة", "الصمامات المفرغة", "الترانزستورات"], a:3 },
+    { q:"أي جهاز يدخل رمز السلعة عند نقطة البيع؟", o:["قارئ الباركود", "جهاز العرض", "الطابعة", "الراسم"], a:0 },
+    { q:"أي حالة تستدعي حاسبًا فائقًا؟", o:["تحرير خطاب", "محاكاة عدد هائل من التفاعلات المناخية", "تسجيل حضور فرد", "عرض قائمة أسعار"], a:1 },
+    { q:"أي جهاز يحوّل الصفحة الورقية إلى صورة رقمية؟", o:["الراسم", "الماسح الضوئي", "الطابعة الليزرية", "مكبر الصوت"], a:1 },
+    { q:"كم بتًا يلزم لتمثيل أربعة بايتات؟", o:["16", "4", "8", "32"], a:3 },
+    { q:"كيف يصنف حاسب مدمج صمم لضبط آلة واحدة؟", o:["محطة عمل رسومية", "عام الغرض", "خاص الغرض", "حاسب فائق بحكم وظيفته"], a:2 },
+    { q:"أي عنصر ينفذ العمليات الحسابية والمنطقية؟", o:["وحدة الحساب والمنطق", "وحدة الإخراج", "وسيط التخزين", "ذاكرة القراءة فقط"], a:0 },
+    { q:"ما وسيط النقل الذي يمثل البيانات بنبضات ضوئية؟", o:["الألياف البصرية", "الكبل المحوري", "الزوج المجدول", "موجات الراديو"], a:0 },
+    { q:"أي نموذج يلائم إدارة حسابات الموظفين من خادم مركزي؟", o:["العميل والخادم", "اتصال مباشر بين جهازين مستقلين", "الند للند بلا خادم مخصص", "تبادل ملفات دون شبكة"], a:0 },
+    { q:"أي نطاق يصف شبكة تربط فروعًا في قارات متعددة؟", o:["شبكة شخصية", "شبكة مدينة", "شبكة محلية", "شبكة واسعة"], a:3 },
+    { q:"في أي طبقة من نموذج OSI تعمل تطبيقات المستخدم؟", o:["العرض", "الجلسة", "التطبيق", "الشبكة"], a:2 },
+    { q:"أي بروتوكول يحوّل اسم موقع إلى عنوان IP؟", o:["FTP", "TCP", "DNS", "SMTP"], a:2 },
+    { q:"أي بروتوكول يتولى النقل الموثوق وإعادة ترتيب البيانات؟", o:["IP", "TCP", "ICMP", "ARP"], a:1 },
+    { q:"أي تقنية تناسب اتصال سماعة لاسلكية بهاتف قريب؟", o:["إيثرنت سلكي", "بلوتوث", "ألياف بصرية", "كبل محوري"], a:1 },
+    { q:"أي خدمة تمثل الحكومة الإلكترونية؟", o:["حجز درس خاص", "شراء كتاب من متجر", "تجديد ترخيص عبر بوابة حكومية", "مشاهدة إعلان تجاري"], a:2 },
+    { q:"ما المثال الأقرب للصحة الإلكترونية؟", o:["متابعة نتائج فحوص مريض عبر سجله الإلكتروني", "إصدار ترخيص مركبة", "بيع تذكرة سفر", "سداد رسوم جمركية"], a:0 },
+    { q:"أي معاملة تمثل تجارة إلكترونية بين شركتين؟", o:["شراء مصنع مواد خام من منصة المورد", "بيع فرد دراجته لفرد آخر", "تجديد مواطن جواز سفره", "شراء طالب هاتفًا من متجر"], a:0 },
+    { q:"أي عنصر يجعل الدرس الرقمي تفاعليًا؟", o:["صورة غلاف ثابتة", "عرض نص طويل", "سؤال تتغير التغذية الراجعة فيه حسب إجابة المتعلم", "ملف صوتي يعمل تلقائيًا"], a:2 },
+    { q:"ما الأداة التي تعرض صفحات الويب للمستخدم؟", o:["المتصفح", "مدير الأقراص", "المترجم البرمجي", "محرر الصوت"], a:0 },
+    { q:"ما التحدي الذي يعالجه تدريب المواطنين على استخدام البوابة؟", o:["انقطاع الكهرباء", "نقص سعة التخزين", "تلف الخوادم", "تفاوت المهارات الرقمية"], a:3 },
+    { q:"ماذا يتيح الرابط التشعبي في مادة تعليمية؟", o:["تشفير الصفحة تلقائيًا", "توسيع سعة الجهاز", "الانتقال إلى مورد مرتبط", "زيادة سرعة المعالج"], a:2 },
+    { q:"يرتفع طلب متجر في موسم التخفيضات ثم ينخفض، أي خيار سحابي يناسبه؟", o:["تثبيت السعة عند الحد الأدنى", "تعديل السعة وفق الحمل", "تخصيص جهاز لكل زائر", "إيقاف القياس"], a:1 },
+    { q:"ما المثال الأقرب لاستخدام تطبيق جاهز عبر السحابة؟", o:["تحرير مستند مشترك من المتصفح", "زيادة ذاكرة الحاسب", "إصلاح شاشة", "تركيب قرص محلي"], a:0 },
+    { q:"ما أساس احتساب التكلفة في نموذج الدفع بحسب الاستخدام؟", o:["عدد موظفي العميل دائمًا", "عدد مباني المؤسسة", "سعر شراء أجهزة العميل", "مقدار الموارد المستهلكة"], a:3 },
+    { q:"أي قرار يساعد على استرجاع ملف حذف بالخطأ؟", o:["الاحتفاظ بنسخ احتياطية مؤرخة", "تغيير اسم المجلد", "ضغط النسخة الوحيدة", "توسيع الشاشة"], a:0 },
+    { q:"ما المقصود بتجميع الموارد السحابية؟", o:["حفظ الملفات على جهاز واحد للمستخدم", "إلزام كل عميل بشراء مركز بيانات", "تخصيص موارد مشتركة لعملاء متعددين وفق الطلب", "توحيد كلمات مرور العملاء"], a:2 },
+    { q:"أي عامل يؤثر مباشرة في وصول موظف إلى تطبيق سحابي عبر الإنترنت؟", o:["نوع الطابعة", "جودة الاتصال", "دقة الكاميرا", "حجم لوحة المفاتيح"], a:1 },
+    { q:"كيف يتعاون فريق موزع على إعداد تقرير سحابي؟", o:["إرسال نسخة منفصلة لكل تعديل", "تحرير مستند مشترك بصلاحيات مناسبة", "تخصيص ورقة مطبوعة لكل فرع", "حفظ الملف على جهاز غير متصل"], a:1 },
+    { q:"أي نموذج يناسب شركة تملك خوادمها وتستأجر لها مساحة وطاقة وتبريدًا؟", o:["البرمجيات كخدمة", "الموقع المشترك", "المركز المملوك بالكامل للشركة", "التخزين على حاسوب الموظف"], a:1 },
+    { q:"ما وظيفة مزود الطاقة غير المنقطع عند انقطاع التيار؟", o:["خفض حرارة الغرفة", "تغذية الأجهزة مؤقتًا حتى عودة الكهرباء أو عمل المولد", "توجيه الحزم", "مراقبة هوية الزائر"], a:1 },
+    { q:"ما الضابط الأكثر ارتباطًا بمنع الدخول المادي غير المصرح به؟", o:["زيادة سرعة الشبكة", "التحقق من الهوية عند الأبواب", "تكبير سعة الخادم", "ضغط السجلات"], a:1 },
+    { q:"أي معيار يرجح عند المفاضلة بين موقعين لمركز بيانات؟", o:["انخفاض التعرض للفيضانات وتوافر التغذية الكهربائية", "قرب الموقع من قاعة التسويق", "عدد المكاتب الإدارية وحده", "لون واجهة المبنى"], a:0 },
+    { q:"أي طبقة من تصنيف مراكز البيانات تدعم الصيانة المتزامنة دون إيقاف الخدمة وتسبق طبقة تحمل الأعطال؟", o:["الأولى", "الثالثة", "الثانية", "الرابعة"], a:1 },
+    { q:"ما الإجراء الأنسب لحماية الخوادم عند تعطل وحدة التبريد الرئيسية؟", o:["زيادة دقة الكاميرات", "إيقاف تسجيل الدخول", "إضافة طابعة", "تشغيل وحدة تبريد بديلة"], a:3 },
+    { q:"ما السجل الذي يوضح من دخل غرفة الخوادم لإجراء إصلاح ومتى غادر؟", o:["جدول عناوين الشبكة", "سجل أرصدة العملاء", "سجل دخول وخروج أفراد الصيانة", "كشف استهلاك الورق"], a:2 },
+    { q:"كيف يختبر المدقق احتساب الخصم بالمحاكاة المتوازية؟", o:["يغير أرصدة العملاء", "يعيد الحساب ببرنامج مستقل ويقارن النتائج", "يعتمد على شرح المبرمج وحده", "يكتفي بعدد الفواتير"], a:1 },
+    { q:"أي وثيقة يحتاجها المحلل قبل تصميم نظام محاسبي جديد؟", o:["متطلبات المستخدمين والضوابط المطلوبة", "قائمة ألوان الواجهة فقط", "عقد شراء الطابعات فقط", "جدول الإجازات فقط"], a:0 },
+    { q:"أي إجراء يحد من اطلاع مستخدم سحابي على رواتب زملائه؟", o:["تسريع الاتصال", "تقليل حجم التقرير", "زيادة مساحة التخزين", "ضبط الصلاحيات وفق الدور الوظيفي"], a:3 },
+    { q:"أي مثال يوضح تكامل البيانات المحاسبية؟", o:["حفظ كل فاتورة بصيغة صورة فقط", "طباعة عدة نسخ من أمر الشراء", "كتابة بيانات البيع من جديد بكل قسم", "ترحيل أثر عملية البيع إلى المخزون والحسابات من سجل واحد"], a:3 },
+    { q:"ما الاستخدام الأنسب للذكاء الاصطناعي في المراجعة؟", o:["توحيد مبالغ الفواتير", "ترشيح معاملات شاذة للفحص", "اعتماد كل قيد تلقائيًا", "إلغاء أدلة المراجعة"], a:1 },
+    { q:"ما الخطوة الأنسب عند رصد فرق بين ناتج المحاكاة وناتج نظام الرواتب؟", o:["إدانة الموظف مباشرة", "فحص المدخلات والقواعد لتفسير الفرق", "تجاهل الفرق إذا صغر", "تعديل الناتج حتى يتطابق"], a:1 },
+    { q:"أي مقياس يربط استثمارًا تقنيًا بهدف تسريع إقفال الحسابات؟", o:["حجم غرفة الخوادم", "عدد ألوان لوحة المعلومات", "مدة الإقفال قبل التنفيذ وبعده", "عدد الشاشات الجديدة"], a:2 },
+    { q:"أي ضابط يدعم استمرارية النظام المحاسبي عند توقف الخدمة السحابية؟", o:["زيادة عدد المستخدمين", "إلغاء الاحتفاظ بالسجلات", "خطة استعادة مجربة ونسخ يمكن استرجاعها", "مشاركة حساب المدير"], a:2 },
+    { q:"أي مما يلي يعد من وحدات الإدخال؟", o:["الفأرة", "الشاشة", "الطابعة", "السماعات"], a:0 },
+    { q:"أي مما يلي يعد من وحدات الإخراج؟", o:["لوحة المفاتيح", "الماسح الضوئي", "الطابعة", "الميكروفون"], a:2 },
+    { q:"أي مما يلي يعد وحدة مزدوجة (إدخال وإخراج معًا)؟", o:["شاشة اللمس", "الفأرة", "الطابعة", "الميكروفون"], a:0 },
+    { q:"الميكروفون والكاميرا والماسح الضوئي أمثلة على:", o:["وحدات الإدخال", "وحدات الإخراج", "وحدات مزدوجة", "وحدات التخزين"], a:0 },
+    { q:"المعالج والذاكرة RAM وROM والقرص الصلب واللوحة الأم توجد داخل:", o:["وحدة النظام", "وحدات الإدخال", "وحدات الإخراج", "وحدات مزدوجة"], a:0 },
+    { q:"ما وظيفة وحدات الإدخال؟", o:["نقل البيانات من وسط خارجي إلى ذاكرة الحاسب", "نقل البيانات المعالجة إلى وسط خارجي", "تخزين البيانات دائمًا", "تشغيل نظام التشغيل"], a:0 },
+    { q:"ما وظيفة وحدات الإخراج؟", o:["نقل البيانات المعالجة إلى وسط خارجي", "إدخال البيانات إلى الذاكرة", "التحكم في الذاكرة", "اكتشاف الأعطال"], a:0 },
+    { q:"ما الذي يقوم به نظام التشغيل مثل Windows وLinux؟", o:["يشغل الحاسب ويتحكم في الذاكرة ووحدات الإدخال والإخراج ويكتشف الأعطال", "يستخدم لصناعة برمجيات أخرى", "يفحص الأقراص ويضغط الملفات", "يعمل بعد تحميل البرامج التطبيقية"], a:0 },
+    { q:"تستخدم لغات البرمجة مثل C وC++ وJava وVisual Basic لـ:", o:["صناعة برمجيات أخرى", "فحص الأقراص", "النسخ الاحتياطي", "عرض المؤشرات"], a:0 },
+    { q:"برامج فحص الأقراص وضغط الملفات والنسخ الاحتياطي تسمى:", o:["البرامج المساعدة", "لغات البرمجة", "أنظمة التشغيل", "البرامج التطبيقية"], a:0 },
+    { q:"Word وExcel وAccess وPowerPoint أمثلة على:", o:["البرامج التطبيقية", "أنظمة التشغيل", "لغات البرمجة", "البرامج المساعدة"], a:0 },
+    { q:"متى تعمل البرامج التطبيقية؟", o:["بعد تحميل نظام التشغيل", "قبل تركيب نظام التشغيل", "دون الحاجة إلى نظام تشغيل", "فقط عند إيقاف الحاسب"], a:0 },
+    { q:"ما ترتيب دورة البيانات داخل الحاسب؟", o:["إدخال ثم معالجة (CPU والذاكرة) ثم إخراج ثم تخزين", "إخراج ثم إدخال ثم تخزين ثم معالجة", "تخزين ثم إخراج ثم إدخال ثم معالجة", "معالجة ثم إدخال ثم إخراج ثم تخزين"], a:0 },
+    { q:"المكونات التي يمكن رؤيتها ولمسها تسمى:", o:["المكونات المادية Hardware", "المكونات البرمجية Software", "البرامج المساعدة", "لغات البرمجة"], a:0 },
+    { q:"أي مما يلي يعد من المكونات البرمجية؟", o:["نظام التشغيل", "اللوحة الأم", "القرص الصلب", "السماعات"], a:0 },
+    { q:"السماعة الرأسية بميكروفون وطابعة الكل في واحد تصنف كـ:", o:["وحدات مزدوجة", "وحدات إدخال فقط", "وحدات إخراج فقط", "وحدات تخزين"], a:0 },
+    { q:"الفأرة ولوحة المفاتيح والماسح الضوئي والكاميرا تنتمي إلى:", o:["وحدات الإدخال", "وحدات الإخراج", "وحدات مزدوجة", "وحدة النظام"], a:0 },
+    { q:"من أمثلة البرامج المساعدة:", o:["ضغط الملفات", "Windows", "Excel", "Java"], a:0 },
+    { q:"الشبكة التي تربط أجهزة قريبة من شخص واحد تسمى:", o:["الشبكة الشخصية PAN", "الشبكة المحلية LAN", "الشبكة الواسعة WAN", "الشبكة الإقليمية MAN"], a:0 },
+    { q:"ربط الهاتف بالسماعة عبر Bluetooth مثال على:", o:["الشبكة الشخصية PAN", "الشبكة المحلية LAN", "الشبكة الإقليمية MAN", "الشبكة الواسعة WAN"], a:0 },
+    { q:"الشبكة التي تغطي مساحة محدودة كمكتب أو معمل أو مدرسة هي:", o:["الشبكة المحلية LAN", "الشبكة الواسعة WAN", "الشبكة الإقليمية MAN", "الشبكة الشخصية PAN"], a:0 },
+    { q:"الشبكة المحلية اللاسلكية WLAN تعتمد غالبًا على:", o:["Wi-Fi", "الألياف البصرية", "الكبل المحوري", "Bluetooth"], a:0 },
+    { q:"ما الاسم الكامل للشبكة الإقليمية MAN؟", o:["Metropolitan Area Network", "Metropolitan Access Node", "Media Area Network", "Managed Area Network"], a:0 },
+    { q:"ربط فروع البنك داخل مدينة واحدة يمثل:", o:["الشبكة الإقليمية MAN", "الشبكة الشخصية PAN", "الشبكة المحلية LAN", "الشبكة الواسعة WAN"], a:0 },
+    { q:"أشهر مثال للشبكة الواسعة WAN هو:", o:["الإنترنت", "البلوتوث", "الشبكة المحلية داخل معمل", "ربط الهاتف بالسماعة"], a:0 },
+    { q:"ما الترتيب الصحيح من الأصغر إلى الأوسع؟", o:["PAN ثم LAN ثم MAN ثم WAN", "WAN ثم MAN ثم LAN ثم PAN", "LAN ثم PAN ثم WAN ثم MAN", "MAN ثم WAN ثم PAN ثم LAN"], a:0 },
+    { q:"ما الاسم الكامل للشبكة المحلية اللاسلكية WLAN؟", o:["Wireless Local Area Network", "Wide Local Area Network", "Wireless Long Area Node", "Wired Local Access Network"], a:0 },
+    { q:"الشبكة الواسعة WAN تربط:", o:["مدنًا ودولًا", "أجهزة داخل غرفة واحدة", "أجهزة قريبة من شخص واحد", "أجهزة داخل مكتب واحد"], a:0 },
+    { q:"التصميم الذي يعتمد على كابل رئيسي واحد يسمى:", o:["Bus", "Star", "Ring", "Mesh"], a:0 },
+    { q:"التصميم الذي يتصل فيه كل جهاز بجهاز مركزي Hub أو Switch يسمى:", o:["Star", "Bus", "Ring", "Mesh"], a:0 },
+    { q:"في تصميم Star، ما الذي يوقف الشبكة؟", o:["تعطل الجهاز المركزي", "قطع كابل فرعي واحد", "زيادة عدد الأجهزة", "تغيير نظام التشغيل"], a:0 },
+    { q:"في تصميم Bus، ما الذي يوقف الشبكة؟", o:["قطع الكابل الرئيسي", "تعطل جهاز واحد", "تعطل جهاز مركزي", "زيادة التخزين"], a:0 },
+    { q:"التصميم الذي يتصل فيه كل جهاز بجاريه في حلقة مغلقة يسمى:", o:["Ring", "Bus", "Star", "Mesh"], a:0 },
+    { q:"التصميم الذي يتصل فيه كل جهاز ببقية الأجهزة يسمى:", o:["Mesh", "Bus", "Star", "Ring"], a:0 },
+    { q:"ما التصميم الأكثر موثوقية لكنه مكلف ومعقد؟", o:["Mesh", "Bus", "Star", "Ring"], a:0 },
+    { q:"ما التصميم الرخيص والسهل في التركيب؟", o:["Bus", "Mesh", "Ring", "Star"], a:0 },
+    { q:"أي تصميمات شبكات ذكرتها المحاضرة؟", o:["Star وRing وMesh وBus", "Hub وSwitch وRouter وBridge", "LAN وWAN وMAN وPAN", "TCP وIP وFTP وDNS"], a:0 },
+    { q:"في شبكة الخادم والعميل يوجد:", o:["خادم مركزي قوي", "لا يوجد خادم مخصص", "كل الأجهزة متساوية", "كل جهاز يدير موارده فقط"], a:0 },
+    { q:"في شبكة الند بالند:", o:["كل الأجهزة متساوية", "يوجد خادم مركزي قوي", "الإدارة مركزية", "التكلفة أعلى دائمًا"], a:0 },
+    { q:"الإدارة في شبكة الخادم والعميل تكون:", o:["مركزية", "موزعة على كل جهاز", "غير موجودة", "تابعة للمستخدم النهائي"], a:0 },
+    { q:"أي الشبكتين أنسب للمنزل والشبكات الصغيرة؟", o:["الند بالند", "الخادم والعميل", "الشبكة الواسعة", "مركز البيانات"], a:0 },
+    { q:"أي الشبكتين أنسب للجامعات والمؤسسات؟", o:["الخادم والعميل", "الند بالند", "الشبكة الشخصية", "الشبكة المحلية اللاسلكية"], a:0 },
+    { q:"أي الشبكتين أعلى تكلفة؟", o:["الخادم والعميل", "الند بالند", "متساويتان", "لا تكلفة لأي منهما"], a:0 },
+    { q:"في نموذج الخادم والعميل:", o:["الخادم يزود والعميل يطلب", "العميل يزود والخادم يطلب", "كل جهاز يزود ويطلب بالتساوي", "لا يوجد تبادل بيانات"], a:0 },
+    { q:"أي مما يلي يعد من المكونات المادية للبنية التحتية؟", o:["الخوادم ومراكز البيانات", "نظم التشغيل", "قواعد البيانات", "محللو النظم"], a:0 },
+    { q:"ERP وCRM يقعان ضمن:", o:["المكونات البرمجية", "المكونات المادية", "الموارد البشرية", "الشبكات"], a:0 },
+    { q:"محللو النظم ومهندسو الشبكات والأمن السيبراني يمثلون:", o:["الموارد البشرية", "المكونات المادية", "البيانات", "البرمجيات"], a:0 },
+    { q:"قواعد ومستودعات البيانات والبيانات الضخمة تمثل:", o:["البيانات", "الشبكات", "البرمجيات", "الموارد البشرية"], a:0 },
+    { q:"LAN وWAN والإنترنت تمثل:", o:["الشبكات", "البيانات", "المكونات المادية", "الموارد البشرية"], a:0 },
+    { q:"المرحلة التي تعتمد على حاسب مركزي كبير تتصل به طرفيات تسمى:", o:["المركزية", "الشخصية", "السحابية", "البنية الذكية"], a:0 },
+    { q:"المرحلة التي يوفر فيها حاسب شخصي لكل مستخدم تسمى:", o:["الشخصية", "المركزية", "الشبكات والإنترنت", "السحابية"], a:0 },
+    { q:"المرحلة التي ظهرت فيها موارد وخدمات عبر الإنترنت تسمى:", o:["السحابية", "المركزية", "الشخصية", "البنية الذكية"], a:0 },
+    { q:"ما المرحلة الخامسة من مراحل تطور البنية التحتية؟", o:["البنية الذكية", "السحابية", "الشبكات والإنترنت", "المركزية"], a:0 },
+    { q:"كم عدد مراحل تطور البنية التحتية المذكورة؟", o:["خمس مراحل", "ثلاث مراحل", "أربع مراحل", "ست مراحل"], a:0 },
+    { q:"«تحويل الأهداف إلى قدرات تشغيلية» يمثل محور:", o:["دعم الاستراتيجية", "الكفاءة التشغيلية", "الأمن والاستمرارية", "دعم الابتكار"], a:0 },
+    { q:"«تقليل الوقت والجهد والتكلفة» يمثل محور:", o:["الكفاءة التشغيلية", "دعم الاستراتيجية", "الميزة التنافسية", "التحول الرقمي"], a:0 },
+    { q:"«بيانات دقيقة في وقتها» يمثل محور:", o:["دعم اتخاذ القرار", "الأمن والاستمرارية", "المرونة والتوسع", "دعم الابتكار"], a:0 },
+    { q:"«التكيف مع نمو المؤسسة» يمثل محور:", o:["المرونة والتوسع", "الميزة التنافسية", "الكفاءة التشغيلية", "دعم الاستراتيجية"], a:0 },
+    { q:"«الانتقال للعمليات الرقمية» يمثل محور:", o:["التحول الرقمي", "المرونة والتوسع", "دعم اتخاذ القرار", "الأمن والاستمرارية"], a:0 },
+    { q:"«حماية البيانات والتعافي» يمثل محور:", o:["الأمن والاستمرارية", "دعم الابتكار", "الميزة التنافسية", "الكفاءة التشغيلية"], a:0 },
+    { q:"«ذكاء اصطناعي وتطبيقات ذكية» يمثل محور:", o:["دعم الابتكار", "التحول الرقمي", "المرونة والتوسع", "دعم الاستراتيجية"], a:0 },
+    { q:"«خدمات أسرع وأكثر مرونة» يمثل محور:", o:["الميزة التنافسية", "الكفاءة التشغيلية", "الأمن والاستمرارية", "دعم اتخاذ القرار"], a:0 },
+    { q:"ما تعريف الحاسب الآلي؟", o:["آلة إلكترونية يمكن بواسطتها إدخال البيانات وتخزينها ومعالجتها لاستخراج المعلومات ثم استرجاعها", "آلة تستخدم للطباعة فقط", "جهاز لتخزين الملفات دون معالجة", "نظام تشغيل لإدارة الشبكات"], a:0 },
+    { q:"ما ترتيب وظيفة الحاسب؟", o:["إدخال ثم تخزين ومعالجة ثم معلومات ثم استرجاع", "استرجاع ثم إدخال ثم معالجة ثم معلومات", "معلومات ثم استرجاع ثم إدخال ثم تخزين", "معالجة ثم استرجاع ثم إدخال ثم معلومات"], a:0 },
+    { q:"الميزة التي تعني نسبة خطأ ضئيلة جدًا هي:", o:["الدقة", "السرعة", "التخزين", "الاقتصادية"], a:0 },
+    { q:"الميزة التي تعني توفير التكلفة والوقت هي:", o:["الاقتصادية", "الدقة", "الاتصالات الشبكية", "التخزين"], a:0 },
+    { q:"الميزة التي تعني تخزين كم هائل داخليًا وخارجيًا هي:", o:["التخزين", "السرعة", "الدقة", "الاتصالات الشبكية"], a:0 },
+    { q:"ما تقنية البناء الأساسية للجيل الأول من الحاسبات؟", o:["الصمامات المفرغة", "الترانزستورات", "الدوائر المتكاملة", "المعالجات الدقيقة"], a:0 },
+    { q:"ما تقنية البناء الأساسية للجيل الثالث من الحاسبات؟", o:["الدوائر المتكاملة IC", "الصمامات المفرغة", "الترانزستورات", "الذكاء الاصطناعي"], a:0 },
+    { q:"الجيل الرابع من الحاسبات اعتمد على:", o:["المعالجات الدقيقة", "الدوائر المتكاملة", "الترانزستورات", "الصمامات المفرغة"], a:0 },
+    { q:"الجيل الخامس من الحاسبات يرتبط بـ:", o:["الذكاء الاصطناعي", "الترانزستورات", "الصمامات المفرغة", "الدوائر المتكاملة"], a:0 },
+    { q:"سرعة الجيل الأول من الحاسبات كانت في حدود:", o:["ملي ثانية", "ميكروثانية", "نانوثانية", "سرعات هائلة"], a:0 },
+    { q:"الجيل الذي ظهرت فيه لغتا FORTRAN وCOBOL هو:", o:["الجيل الثاني", "الجيل الأول", "الجيل الثالث", "الجيل الرابع"], a:0 },
+    { q:"الجيل الذي ارتبطت فيه وحدة البايت كوحدة للبيانات هو:", o:["الجيل الثالث", "الجيل الأول", "الجيل الثاني", "الجيل الخامس"], a:0 },
+    { q:"الجيل الذي ظهر فيه الحاسب الشخصي وذاكرة RAM وROM هو:", o:["الجيل الرابع", "الجيل الثاني", "الجيل الثالث", "الجيل الأول"], a:0 },
+    { q:"من أمثلة حاسبات الجيل الأول:", o:["ENIAC وIBM", "SAP وOracle", "AWS وAzure", "Power BI وTableau"], a:0 },
+    { q:"الحاسب الذي يعالج بيانات رقمية فقط (قيم محددة) يسمى:", o:["الرقمي Digital", "التناظري Analog", "الهجين Hybrid", "حاسب التحكم"], a:0 },
+    { q:"الحاسب الذي يعالج قيمًا متغيرة كالصوت والحرارة يسمى:", o:["التناظري Analog", "الرقمي Digital", "الهجين Hybrid", "محطة العمل"], a:0 },
+    { q:"الحاسب الذي يجمع خصائص الحاسب الرقمي والتناظري يسمى:", o:["الهجين Hybrid", "الرقمي Digital", "التناظري Analog", "العمالقة Super"], a:0 },
+    { q:"جهاز مراقبة ضغط الدم مثال على الحاسب:", o:["التناظري", "الرقمي", "الهجين", "الفائق"], a:0 },
+    { q:"أجهزة العناية المركزة مثال على الحاسب:", o:["الهجين", "الرقمي", "التناظري", "الدقيق"], a:0 },
+    { q:"الحاسب الأسرع والأكثر تكلفة ويستخدم في البحوث العلمية هو:", o:["العمالقة Super", "الدقيقة Micro", "المتوسطة Mini", "محطة العمل"], a:0 },
+    { q:"الحاسب الذي يخدم مئات المستخدمين في الشركات والجامعات هو:", o:["الكبيرة Mainframe", "الدقيقة Micro", "العمالقة Super", "حاسب التحكم"], a:0 },
+    { q:"أرخص أنواع الحواسيب ولمستخدم واحد هو:", o:["الدقيقة Micro", "العمالقة Super", "الكبيرة Mainframe", "المتوسطة Mini"], a:0 },
+    { q:"الحاسب القوي المستخدم في التصميم الهندسي هو:", o:["محطة العمل Workstation", "حاسب التحكم", "الدقيقة", "المتوسطة"], a:0 },
+    { q:"الحاسب الذي يراقب العمليات ويتحكم بها في خطوط الإنتاج هو:", o:["حاسب التحكم Control", "محطة العمل", "العمالقة", "الهجين"], a:0 },
+    { q:"الصراف الآلي ATM يصنف حسب الغرض كحاسب:", o:["خاص الأغراض", "عام الأغراض", "فائق", "هجين"], a:0 },
+    { q:"الحاسب المكتبي واللاب توب والهاتف الذكي والجهاز اللوحي تصنف حسب الغرض كـ:", o:["عامة الأغراض", "خاصة الأغراض", "عمالقة", "متوسطة"], a:0 },
+    { q:"كم بتًا يتألف منها عنوان IPv4؟", o:["32 بتًا", "128 بتًا", "64 بتًا", "16 بتًا"], a:0 },
+    { q:"كم بتًا يتألف منها عنوان IPv6؟", o:["128 بتًا", "32 بتًا", "64 بتًا", "256 بتًا"], a:0 },
+    { q:"أي طبقة تأتي أولًا في نموذج OSI؟", o:["الطبقة الفيزيائية", "طبقة التطبيق", "طبقة الشبكة", "طبقة العرض"], a:0 },
+    { q:"أي طبقة تأتي سابعة في نموذج OSI؟", o:["طبقة التطبيق", "الطبقة الفيزيائية", "طبقة الجلسة", "طبقة النقل"], a:0 },
+    { q:"ما البروتوكول المستخدم لنقل الملفات بين الأجهزة؟", o:["FTP", "DNS", "SMTP", "ICMP"], a:0 },
+    { q:"ما الذي يحدد قواعد تبادل الرسائل بين الأجهزة؟", o:["البروتوكولات", "الكابلات", "نظام التشغيل", "البرامج التطبيقية"], a:0 },
+    { q:"ما معنى قابلية التوسع؟", o:["قدرة النظام على استيعاب زيادة الطلب", "عدد ساعات عمل النظام دون انقطاع", "سرعة نقل الملفات", "ثبات عدد المستخدمين"], a:0 },
+    { q:"ساعات عمل النظام دون انقطاع ترتبط بـ:", o:["التوافر", "قابلية التوسع", "دقة البيانات", "المرونة"], a:0 },
+    { q:"دقة بيانات الإدارة تتطلب أيضًا:", o:["التحقق من المدخلات وضبط إجراءات تحديث البيانات", "شراء خوادم أسرع فقط", "زيادة عدد الشاشات", "إلغاء الرقابة"], a:0 },
+    { q:"ما معنى مرونة البنية التحتية؟", o:["سهولة تكييف الموارد والخدمات مع تغير الاحتياجات", "صعوبة التعديل بعد التركيب", "ثبات الموارد دائمًا", "منع التوسع"], a:0 },
+    { q:"ما الذي يضمه مركز البيانات؟", o:["خوادم وشبكات وتجهيزات طاقة وتبريد وحماية", "أجهزة التخزين فقط", "خوادم فقط", "كابلات فقط"], a:0 },
+    { q:"مدة عمل مزود الطاقة غير المنقطع محدودة بـ:", o:["سعة البطاريات والحمل", "حجم غرفة الخوادم", "عدد الخوادم", "سرعة الشبكة"], a:0 },
+    { q:"في نموذج الموقع المشترك تحتفظ الشركة بـ:", o:["ملكية خوادمها", "ملكية مبنى المركز", "إدارة التبريد بالكامل", "مسؤولية الأمن بالكامل"], a:0 },
+    { q:"ما المقصود بالمحاكاة المتوازية في المراجعة؟", o:["إعادة معالجة البيانات بصورة مستقلة ومقارنة المخرجات دون تغيير السجلات الأصلية", "تغيير السجلات التشغيلية لإجراء المقارنة", "الاعتماد على شرح المبرمج وحده", "إلغاء المقارنة"], a:0 },
+    { q:"عند التعاقد مع مزود سحابي، تبقى مسؤولية تحديد من يحق له الوصول ومراجعة الصلاحيات على:", o:["المنشأة", "مزود الخدمة وحده", "الموظف نفسه", "لا أحد"], a:0 },
+    { q:"المعاملة التي يصنفها نموذج ذكاء اصطناعي على أنها شاذة تعني:", o:["إشارة تستدعي التحقيق وجمع الأدلة قبل الحكم", "إثباتًا قاطعًا للاحتيال", "خطأ يجب تجاهله", "دليلًا كافيًا للإدانة"], a:0 },
+    { q:"بماذا يقاس نجاح النظام المحاسبي كذلك؟", o:["بأثر النظام على الهدف المحدد مثل دقة التقارير أو زمن إعدادها", "بنجاح تثبيت النظام فقط", "بعدد المستخدمين", "بحجم قاعدة البيانات"], a:0 },
+    { q:"علامَ يساعد ربط خطة التكنولوجيا بأهداف الأعمال؟", o:["ترتيب أولويات الاستثمار", "إلغاء الاستثمار", "زيادة التكلفة دائمًا", "إلغاء التقارير"], a:0 },
+    { q:"ما الفرق بين الإنترنت والويب؟", o:["الإنترنت شبكة الشبكات (البنية) والويب خدمة تعمل فوقه", "هما اسمان للبنية نفسها", "الويب شبكة والإنترنت متصفح", "لا علاقة بينهما"], a:0 },
+    { q:"ماذا تشمل التجارة الإلكترونية؟", o:["التعاملات بين المنشآت وغيرها من صور التبادل الإلكتروني", "مبيعات المنشآت للمستهلك النهائي فقط", "الدفع الحكومي فقط", "خدمات الصحة فقط"], a:0 },
+    { q:"على ماذا يقوم التفاعل في الدرس الرقمي؟", o:["إتاحة أفعال للمتعلم يستجيب لها المحتوى مثل الإجابة وتلقي تغذية راجعة", "نشر كتاب مصور", "عرض نص طويل", "ملف صوتي يعمل تلقائيًا"], a:0 },
+    { q:"الخدمة الصحية الإلكترونية يمكن أن تقلل:", o:["الحاجة إلى انتقال المريض للاطلاع على نتيجة فحصه", "دقة التشخيص", "عدد الأطباء", "سرعة الإنترنت"], a:0 }
+  ];
+  var TFQ = [
+    { q:"تدخل البرمجيات والشبكات ضمن البنية التحتية لتكنولوجيا المعلومات.", a:0 },
+    { q:"تقاس قابلية التوسع بعدد ساعات عمل النظام دون انقطاع.", a:1 },
+    { q:"قد يؤدي تعطل مورد مشترك إلى تأثر أكثر من إدارة.", a:0 },
+    { q:"يكفي شراء خوادم أسرع لضمان دقة بيانات الإدارة.", a:1 },
+    { q:"تتيح الشبكات اللاسلكية الوصول إلى موارد المؤسسة أثناء التنقل ضمن نطاق التغطية.", a:0 },
+    { q:"تعني مرونة البنية التحتية صعوبة تعديلها بعد تركيبها.", a:1 },
+    { q:"يمكن أن يدعم الاستثمار في البنية التحتية إطلاق خدمة رقمية جديدة.", a:0 },
+    { q:"استعملت حاسبات الجيل الأول الترانزستورات بوصفها تقنية البناء الأساسية.", a:1 },
+    { q:"يستطيع الحاسب العام الغرض تنفيذ مهام مختلفة بتغيير البرامج.", a:0 },
+    { q:"يصنف قارئ البصمة ضمن وحدات الإخراج.", a:1 },
+    { q:"يجمع الحاسب الهجين خصائص الحاسبات الرقمية والتناظرية.", a:0 },
+    { q:"يستطيع البت الواحد تمثيل ثماني قيم مختلفة في اللحظة نفسها.", a:1 },
+    { q:"تؤدي شاشة اللمس وظيفتي عرض المعلومات واستقبال إدخال المستخدم.", a:0 },
+    { q:"يعد البرنامج الذي يدير موارد الحاسب جزءًا من العتاد المادي.", a:1 },
+    { q:"يمكن للجهاز في شبكة الند للند أن يطلب موردًا وأن يتيحه لغيره.", a:0 },
+    { q:"تقتصر شبكة المدينة على الأجهزة داخل غرفة واحدة.", a:1 },
+    { q:"تحدد البروتوكولات قواعد تبادل الرسائل بين الأجهزة.", a:0 },
+    { q:"يتألف عنوان IPv4 من 128 بتًا.", a:1 },
+    { q:"يستخدم بروتوكول FTP لنقل الملفات بين الأجهزة.", a:0 },
+    { q:"تقع طبقة التطبيق أسفل الطبقة الفيزيائية في نموذج OSI.", a:1 },
+    { q:"تستطيع الشبكة المحلية ربط أجهزة بوسائط سلكية ولاسلكية.", a:0 },
+    { q:"كل عملية دفع عبر الإنترنت تعد خدمة حكومية إلكترونية.", a:1 },
+    { q:"يمكن للخدمة الصحية الإلكترونية تقليل الحاجة إلى انتقال المريض للاطلاع على نتيجة فحصه.", a:0 },
+    { q:"تقتصر التجارة الإلكترونية على مبيعات المنشآت للمستهلك النهائي.", a:1 },
+    { q:"يتيح إنتاج الوسائط المتعددة الجمع بين النص والصوت والصورة في مادة واحدة.", a:0 },
+    { q:"يعد الويب والإنترنت اسمين للبنية نفسها من الناحية التقنية.", a:1 },
+    { q:"قد تعوق محدودية الاتصال استفادة سكان بعض المناطق من الخدمات الحكومية الرقمية.", a:0 },
+    { q:"يكفي نشر كتاب مصور حتى يصبح محتواه تفاعليًا.", a:1 },
+    { q:"تتيح الحوسبة السحابية استخدام موارد بعيدة عبر الشبكة.", a:0 },
+    { q:"يشترط استخدام البريد السحابي أن يمتلك المستخدم خادم البريد في منزله.", a:1 },
+    { q:"يمكن للمؤسسة خفض مواردها السحابية بعد انتهاء فترة الذروة.", a:0 },
+    { q:"يضمن نقل الملفات إلى السحابة أن يستعيد المستخدم كل نسخة سابقة منها.", a:1 },
+    { q:"تسمح مشاركة الموارد بخدمة عدة مستخدمين من بنية مادية مشتركة.", a:0 },
+    { q:"تحتسب تكلفة كل خدمة سحابية برسوم ثابتة بصرف النظر عن عقدها.", a:1 },
+    { q:"يحرر تقديم التطبيقات عبر المتصفح المستخدم من تثبيت نسخة كاملة على كل جهاز.", a:0 },
+    { q:"يقتصر مركز البيانات على أجهزة التخزين.", a:1 },
+    { q:"تساعد مصادر الطاقة البديلة على استمرار تشغيل خدمات مركز البيانات.", a:0 },
+    { q:"يغني تركيب كاميرات مراقبة عن التحقق من هوية الزائر عند الباب.", a:1 },
+    { q:"تحتفظ الشركة بملكية خوادمها عند استضافتها في مركز موقع مشترك.", a:0 },
+    { q:"يكفي تأمين المدخل الرئيسي وترك غرفة الخوادم مفتوحة لكل موظف.", a:1 },
+    { q:"تؤخذ المخاطر البيئية في الاعتبار عند اختيار موقع مركز البيانات.", a:0 },
+    { q:"يفترض أن يستمر مزود الطاقة غير المنقطع في تشغيل المركز إلى أجل غير محدود.", a:1 },
+    { q:"يفيد إشراك المحاسبين في تحليل النظام في تحديد متطلبات التقارير والرقابة.", a:0 },
+    { q:"تتطلب المحاكاة المتوازية تغيير السجلات التشغيلية الأصلية لإجراء المقارنة.", a:1 },
+    { q:"قد يؤدي تكرار إدخال الفاتورة في أنظمة مستقلة إلى اختلاف القيم بين الأقسام.", a:0 },
+    { q:"يعفي التعاقد مع مزود سحابي المنشأة من إدارة صلاحيات مستخدميها.", a:1 },
+    { q:"يمكن استخدام أدوات التدقيق لاختيار معاملات ذات خصائص محددة للفحص.", a:0 },
+    { q:"كل معاملة يصنفها نموذج ذكاء اصطناعي على أنها شاذة تثبت وجود احتيال.", a:1 },
+    { q:"يساعد ربط خطة التكنولوجيا بأهداف الأعمال على ترتيب أولويات الاستثمار.", a:0 },
+    { q:"يكفي نجاح تثبيت النظام المحاسبي للحكم بأن المشروع حقق هدفه الإداري.", a:1 },
+    { q:"وحدات الإدخال تنقل البيانات من وسط خارجي إلى ذاكرة الحاسب.", a:0 },
+    { q:"الميكروفون والكاميرا من وحدات الإخراج.", a:1 },
+    { q:"شاشة اللمس وحدة إدخال فقط وليست مزدوجة.", a:1 },
+    { q:"المعالج والذاكرة والقرص الصلب واللوحة الأم توجد داخل وحدة النظام.", a:0 },
+    { q:"دورة البيانات داخل الحاسب تبدأ بوحدات الإخراج.", a:1 },
+    { q:"الشبكة الشخصية PAN تربط أجهزة قريبة من شخص واحد.", a:0 },
+    { q:"الإنترنت هو أشهر مثال للشبكة الواسعة WAN.", a:0 },
+    { q:"الشبكة المحلية LAN تغطي مساحات واسعة بين الدول.", a:1 },
+    { q:"الشبكة الإقليمية MAN قد تربط فروع بنك داخل مدينة.", a:0 },
+    { q:"الترتيب من الأوسع إلى الأصغر هو WAN ثم MAN ثم LAN ثم PAN.", a:0 },
+    { q:"في تصميم Star يتصل كل جهاز بجهاز مركزي.", a:0 },
+    { q:"تصميم Mesh رخيص وغير معقد.", a:1 },
+    { q:"في تصميم Ring يتصل كل جهاز بجاريه في حلقة مغلقة.", a:0 },
+    { q:"في تصميم Bus قطع الكابل الرئيسي يوقف الشبكة.", a:0 },
+    { q:"تصميم Star يتعطل إذا تعطل الجهاز المركزي.", a:0 },
+    { q:"في شبكة الند بالند لا يوجد خادم مخصص.", a:0 },
+    { q:"في شبكة الخادم والعميل الإدارة مركزية.", a:0 },
+    { q:"شبكة الند بالند اقتصادية وسهلة التركيب.", a:0 },
+    { q:"البنية التحتية تشمل الموارد البشرية مثل محللي النظم ومهندسي الشبكات.", a:0 },
+    { q:"تقتصر مكونات البنية التحتية على المكونات المادية.", a:1 },
+    { q:"مراحل تطور البنية التحتية خمس مراحل.", a:0 },
+    { q:"المرحلة المركزية تعتمد على حاسب شخصي لكل مستخدم.", a:1 },
+    { q:"المرحلة الخامسة هي البنية الذكية القائمة على الذكاء الاصطناعي وإنترنت الأشياء.", a:0 },
+    { q:"امتلاك البنية التحتية يحقق ميزة تنافسية تلقائيًا.", a:1 },
+    { q:"دعم الاستراتيجية يعني تحويل الأهداف إلى قدرات تشغيلية.", a:0 },
+    { q:"الأمن والاستمرارية يعني حماية البيانات والتعافي.", a:0 },
+    { q:"الدقة من مميزات الحاسب وتعني نسبة خطأ ضئيلة جدًا.", a:0 },
+    { q:"من مميزات الحاسب السرعة والدقة والتخزين والاتصالات الشبكية والاقتصادية.", a:0 },
+    { q:"محطة العمل حاسب قوي لمهام تخصصية مثل التصميم الهندسي.", a:0 },
+    { q:"الحاسب الفائق أرخص أنواع الحواسيب.", a:1 },
+    { q:"حاسب التحكم يراقب العمليات ويتحكم بها في خطوط الإنتاج.", a:0 },
+    { q:"الجيل الثالث من الحاسبات اعتمد على المعالجات الدقيقة.", a:1 },
+    { q:"الجيل الرابع ارتبط بظهور الحاسب الشخصي وذاكرة RAM وROM.", a:0 },
+    { q:"سرعة الجيل الخامس أعلى من سرعة الجيل الأول.", a:0 },
+    { q:"عنوان IPv6 يتألف من 32 بتًا.", a:1 },
+    { q:"طبقة التطبيق هي الطبقة السابعة في نموذج OSI.", a:0 },
+    { q:"مدة مزود الطاقة غير المنقطع غير محدودة.", a:1 },
+    { q:"تبقى المنشأة مسؤولة عن صلاحيات مستخدميها عند التعاقد مع مزود سحابي.", a:0 },
+    { q:"تصنيف معاملة على أنها شاذة يعني إثبات وجود احتيال.", a:1 },
+    { q:"يقاس نجاح النظام المحاسبي بأثره على الهدف المحدد مثل دقة التقارير أو زمن إعدادها.", a:0 }
+  ];
+
+  // flat list: كل أسئلة الاختيار المتعدد الأول، وبعدها كل أسئلة الصح/غلط
+  var QS = [];
+  MCQ.forEach(function(q){ QS.push({ q:q.q, o:q.o, a:q.a, tf:false, imp:!!q.imp }); });
+
+  // خلط الاختيارات: ترتيب ثابت لكل سؤال (نفس الترتيب كل مرة) عشان الحفظ والتقييم والمراجعة تفضل مظبوطة
+  function seedOf(str){
+    var h = 2166136261;
+    for (var si = 0; si < str.length; si++){ h ^= str.charCodeAt(si); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function rngOf(seed){
+    var a = seed;
+    return function(){
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  QS.forEach(function(q){
+    if (q.tf) return;
+    var rnd = rngOf(seedOf(q.q));
+    var order = q.o.map(function(_, i){ return i; });
+    for (var i = order.length - 1; i > 0; i--){
+      var j = Math.floor(rnd() * (i + 1));
+      var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+    }
+    q.a = order.indexOf(q.a);
+    q.o = order.map(function(k){ return q.o[k]; });
+  });
+  TFQ.forEach(function(q){ QS.push({ q:q.q, o:TFV, a:q.a, tf:true }); });
+  var TOTAL = QS.length * PER;
+
+  // أول سؤال صح/غلط بعد بلوك الاختيارات
+  var TF_START = -1;
+  for (var t0 = 0; t0 < QS.length; t0++){
+    if (QS[t0].tf){ TF_START = t0; break; }
+  }
+
+
+
+  function renderTransition(){
+    seekEnabledSet(false);
+    header({});
+    document.getElementById("barWrap").classList.add("nobar");
+    setBar(TF_START / QS.length);
+    screenEl.innerHTML = "";
+
+    var card = el("section","card intro");
+    var pad = el("div","pad");
+    pad.appendChild(el("h2","h-title","يلا ندخل على القسم التاني"));
+    var p = el("p","en","أسئلة الصح والخطأ");
+    p.setAttribute("dir","rtl");
+    pad.appendChild(p);
+    var b = el("button","btn","يلا بينا ▶");
+    b.type = "button";
+    b.addEventListener("click", function(){
+      renderQuestion();
+      window.scrollTo({top:0,behavior:"smooth"});
+    });
+    pad.appendChild(b);
+    card.appendChild(pad);
+    screenEl.appendChild(card);
+  }
+
+  function ansLabel(item, i){
+    if (item.tf) return (i === 0 ? "صح ✓" : "خطأ ✘");
+    return KEYS[i] + ") " + item.o[i];
+  }
+
+  function rvItem(n, item, rec){
+    var li = el("li", "rv-item " + (rec.ok ? "ok" : "no"));
+    var head = el("button","rv-head");
+    head.type = "button";
+    head.appendChild(el("span","rv-ico", rec.ok ? "✓" : "✗"));
+
+    var qwrap = el("div","rv-q");
+    qwrap.appendChild(document.createTextNode("السؤال " + d(n) + ": " + item.q));
+    if (item.imp) qwrap.appendChild(el("span","imp-badge","مهم"));
+    head.appendChild(qwrap);
+    head.appendChild(el("span","chev","▾"));
+    li.appendChild(head);
+
+    var body = el("div","rv-body");
+    if (!rec.ok){
+      var bad = el("div","rv-line bad");
+      bad.appendChild(el("b",null,"✗"));
+      bad.appendChild(el("span",null,"إجابتك: " + ansLabel(item, rec.pick)));
+      body.appendChild(bad);
+    }
+    var good = el("div","rv-line good");
+    good.appendChild(el("b",null,"✓"));
+    good.appendChild(el("span",null,(rec.ok ? "إجابتك: " : "الإجابة الصحيحة: ") + ansLabel(item, item.a)));
+    body.appendChild(good);
+    li.appendChild(body);
+
+    head.addEventListener("click", function(){ li.classList.toggle("open"); });
+    return li;
+  }
+
+  function renderReview(){
+    var wrong = [], right = [], i;
+    for (i = 0; i < QS.length; i++){
+      if (!answers[i]) continue;
+      if (answers[i].ok) right.push(i); else wrong.push(i);
+    }
+
+    var card = el("section","card review");
+    var h = el("h2","rv-h");
+    h.appendChild(el("span",null,"☰"));
+    h.appendChild(el("span",null,"مراجعة الإجابات"));
+    card.appendChild(h);
+
+    var sum = el("div","rv-sum");
+    sum.appendChild(el("span","rv-pill ok","✓ صح: " + d(right.length)));
+    sum.appendChild(el("span","rv-pill no","✗ غلط: " + d(wrong.length)));
+    card.appendChild(sum);
+
+    if (!wrong.length && !right.length){
+      card.appendChild(el("p","rv-empty","لسه مفيش أسئلة اتجاوبت."));
+    } else {
+      if (wrong.length){
+        var h1 = el("h3","rv-t no");
+        h1.appendChild(document.createTextNode("الأسئلة اللي حليتها غلط"));
+        h1.appendChild(el("span","n","(" + d(wrong.length) + ")"));
+        card.appendChild(h1);
+        var ol1 = el("ol","rv-list");
+        wrong.forEach(function(k){ ol1.appendChild(rvItem(k + 1, QS[k], answers[k])); });
+        card.appendChild(ol1);
+      }
+      if (right.length){
+        var h2 = el("h3","rv-t ok");
+        h2.appendChild(document.createTextNode("الأسئلة اللي حليتها صح"));
+        h2.appendChild(el("span","n","(" + d(right.length) + ")"));
+        card.appendChild(h2);
+        var ol2 = el("ol","rv-list");
+        right.forEach(function(k){ ol2.appendChild(rvItem(k + 1, QS[k], answers[k])); });
+        card.appendChild(ol2);
+      }
+    }
+
+    var back = el("button","rv-toggle","↺ العودة للاختبار");
+    back.type = "button";
+    back.addEventListener("click", function(){
+      clearProgress(); idx = 0; score = 0; answers = [];
+      renderIntro();
+      window.scrollTo({top:0,behavior:"smooth"});
+    });
+    card.appendChild(back);
+    return card;
+  }
+
+  function shareResult(p, correctCount, answeredCount){
+    var url = location.href.split("?")[0];
+    var text = "نتيجتي في اختبار البنية التحتية: " + pct(p) + " (" + d(correctCount) + " صح من " + d(answeredCount) + ")";
+    if (navigator.share){
+      navigator.share({ title:"اختبار البنية التحتية", text:text, url:url }).catch(function(){});
+      return;
+    }
+    var done = function(){
+      var t = document.createElement("div");
+      t.className = "fbx good";
+      t.style.marginTop = "10px";
+      t.textContent = "اتنقل اللينك، ابعته لأصحابك ✓";
+      var btn = document.getElementById("shareBtn");
+      if (btn && btn.parentNode) btn.parentNode.parentNode.appendChild(t);
+      setTimeout(function(){ if (t.parentNode) t.parentNode.removeChild(t); }, 2500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text + " " + url).then(done, function(){ prompt("انسخ اللينك:", url); });
+    } else {
+      prompt("انسخ اللينك:", url);
+    }
+  }
+
+  function renderResult(){
+    seekEnabledSet(false);
+    clearProgress();
+    document.getElementById("barWrap").classList.add("nobar");
+    setBar(1);
+    header({ home: true });
+    screenEl.innerHTML = "";
+
+    // النتيجة بتتحسب على الأسئلة اللي اتجاوبت بس
+    var answeredCount = 0, correctCount = 0, qi;
+    for (qi = 0; qi < QS.length; qi++){
+      if (answers[qi]){ answeredCount++; if (answers[qi].ok) correctCount++; }
+    }
+    var wrongCount = answeredCount - correctCount;
+    var p = answeredCount ? Math.round(correctCount / answeredCount * 100) : 0;
+    var msg, sub;
+    if (!answeredCount){ msg = "لسه مفيش أسئلة اتجاوبت."; sub = "ابدأ الاختبار الأول."; }
+    else if (p === 100){ msg = "أداء ممتاز ★"; sub = "كل إجاباتك صح، كمل كده!"; }
+    else if (p >= 80){ msg = "أداء ممتاز ★"; sub = "نتيجة عالية جدًا، راجع الغلط بس."; }
+    else if (p >= 60){ msg = "أداء جيد ★"; sub = "مستواك جيد ولكن يمكنك تحقيق أفضل!"; }
+    else if (p >= 40){ msg = "محتاج مراجعة ★"; sub = "راجع الموضوع تاني وجرّب من جديد."; }
+    else { msg = "ابدأ من الأول ★"; sub = "راجع الموضوع من الأول وبعدين جرّب تاني."; }
+
+    var card = el("section","card result");
+    var rh = el("div","rh");
+    rh.appendChild(el("span",null,"🏆"));
+    rh.appendChild(el("span",null,"نتيجة الاختبار"));
+    card.appendChild(rh);
+
+    var ring = el("div","ring");
+    ring.style.setProperty("--p", p);
+    var rin = el("div","ringin");
+    rin.appendChild(el("span","pctv", pct(p)));
+    ring.appendChild(rin);
+    card.appendChild(ring);
+
+    card.appendChild(el("p","scoreline","جاوبت بـ " + d(correctCount) + " من " + d(answeredCount) + " سؤال"));
+
+    var row = el("div","statrow");
+    var okBox = el("div","rstat ok");
+    var okL = el("div");
+    okL.appendChild(el("div","n", d(correctCount)));
+    okL.appendChild(el("div","t","إجابات صحيحة"));
+    okBox.appendChild(okL);
+    okBox.appendChild(el("span",null,"✓"));
+    row.appendChild(okBox);
+    var noBox = el("div","rstat no");
+    var noL = el("div");
+    noL.appendChild(el("div","n", d(wrongCount)));
+    noL.appendChild(el("div","t","إجابات خاطئة"));
+    noBox.appendChild(noL);
+    noBox.appendChild(el("span",null,"✗"));
+    row.appendChild(noBox);
+    card.appendChild(row);
+
+    var ev = el("div","eval", msg);
+    ev.appendChild(el("span","sub", sub));
+    card.appendChild(ev);
+
+    var actions = el("div","actions");
+    var again = el("button","btn ghost","↻ إعادة الاختبار");
+    again.type = "button";
+    again.addEventListener("click", function(){
+      idx = 0; score = 0; answers = [];
+      renderIntro();
+      window.scrollTo({top:0,behavior:"smooth"});
+    });
+    actions.appendChild(again);
+    var share = el("button","btn","➦ مشاركة النتيجة");
+    share.type = "button";
+    share.id = "shareBtn";
+    share.addEventListener("click", function(){ shareResult(p, correctCount, answeredCount); });
+    actions.appendChild(share);
+    card.appendChild(actions);
+
+    card.appendChild(el("p","bye","بالتوفيق للجميع"));
+    card.appendChild(el("p","bye-name","𝓐𝓵𝓲"));
+    screenEl.appendChild(card);
+    screenEl.appendChild(renderReview());
+  }
+
+  renderIntro(readSaved());
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
